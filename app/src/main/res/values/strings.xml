@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Pico Serial</string>
+
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_connected_fmt">%1$s · %2$d</string>
+
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_baud_fmt">%1$d ▾</string>
+    <string name="action_ending_fmt">%1$s ▾</string>
+    <string name="action_time">Time</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_send">Send</string>
+    <string name="action_jump_bottom">Jump to latest output</string>
+
+    <string name="hint_send">Send to Pico…</string>
+    <string name="empty_title">Ready for your Pico</string>
+    <string name="empty_subtitle">Plug in a Raspberry Pi Pico over USB OTG and tap Connect.</string>
+    <string name="empty_hint">115200 baud · CDC-ACM · Two-way serial</string>
+
+    <string name="msg_no_usb_host">This device does not report USB Host (OTG) support.</string>
+    <string name="msg_no_device">No compatible Pico or CDC-ACM serial device found.</string>
+    <string name="msg_permission_requested">Requesting USB permission…</string>
+    <string name="msg_permission_denied">USB permission denied.</string>
+    <string name="msg_connected_fmt">Connected to %1$s (%2$d baud, 8N1, DTR/RTS on)</string>
+    <string name="msg_disconnected">Disconnected.</string>
+    <string name="msg_baud_updated_fmt">Baud rate set to %1$d.</string>
+    <string name="msg_ending_updated_fmt">Line ending: %1$s</string>
+    <string name="msg_copied">Session log copied to clipboard.</string>
+    <string name="msg_nothing_to_copy">Nothing to copy yet.</string>
+    <string name="msg_not_connected_send">Connect to a Pico before sending.</string>
+    <string name="msg_device_attached_fmt">USB device attached: %1$s</string>
+    <string name="msg_device_detached_fmt">USB device detached: %1$s</string>
+    <string name="clipboard_label">Pico Serial Log</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Pico Serial",
+  "description": "Zero-dependency native Android USB OTG serial terminal for communicating with a Raspberry Pi Pico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_window">#0D1110</color>
+    <color name="surface_chrome">#161D1B</color>
+    <color name="surface_terminal">#111615</color>
+    <color name="surface_input">#1C2422</color>
+    <color name="surface_chip">#222B28</color>
+    <color name="surface_chip_active">#1A3A2B</color>
+    <color name="divider">#27312E</color>
+
+    <color name="text_primary">#E6ECE9</color>
+    <color name="text_secondary">#99A8A1</color>
+    <color name="text_muted">#77857E</color>
+    <color name="text_hint">#65736C</color>
+
+    <color name="accent">#3DDC84</color>
+    <color name="accent_pressed">#2BC36F</color>
+    <color name="on_accent">#082012</color>
+    <color name="accent_soft">#3DDC84</color>
+
+    <color name="log_rx">#E6ECE9</color>
+    <color name="log_tx">#3DDC84</color>
+    <color name="log_sys">#8FA098</color>
+    <color name="log_err">#FF6B6B</color>
+    <color name="log_time">#6C7A73</color>
+
+    <color name="status_connected">#3DDC84</color>
+    <color name="status_connecting">#F59E0B</color>
+    <color name="status_disconnected">#616E68</color>
+
+    <color name="ripple_neutral">#28FFFFFF</color>
+    <color name="ripple_accent">#33000000</color>
+</resources>
